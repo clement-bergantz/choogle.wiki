@@ -4,7 +4,7 @@ But it also has super powers.
 
 Call the .placify method on it to fetch data related to rating, reviews, phone number... and a lot more.
 Ex : I'm looking for the rating of l'Evidence Café (located in an 'evidence' variable).
-$ evidence.placify.rating => 4,7
+`evidence.placify.rating => 4,7`
 
 The placify method is an instance method that looks for the Google Place equivalent of the place (via it's api_goolge_id).
 
