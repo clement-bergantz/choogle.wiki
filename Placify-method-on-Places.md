@@ -8,8 +8,10 @@ $ evidence.placify.rating => 4,7
 
 The placify method is an instance method that looks for the Google Place equivalent of the place (via it's api_goolge_id).
 
-Find full data options here: https://developers.google.com/places/web-service/details
-
 This will be super useful when displaying cards on the map (and of course for the final result).
 
 I tried to comment my code, because it's not that straightforward. Do not hesitate to ask me about it.
+
+Useful links:
+- Find full data options here: https://developers.google.com/places/web-service/details
+- Gem doc: https://github.com/qpowell/google_places
